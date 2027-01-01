@@ -1,6 +1,6 @@
 # Agent Instructions
 
-Read **SKILL.md first**.
+For manuscript revision or reviewer responses, start with [SKILL.md](SKILL.md). For repository maintenance, inspect the affected files directly.
 
 Do not preload the rest of the repository unless the current task specifically needs a detailed checklist or template.
 

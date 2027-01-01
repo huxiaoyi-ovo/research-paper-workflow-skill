@@ -1,6 +1,6 @@
 ---
 name: scientific-paper-revision
-description: Lean PI/reviewer workflow for revising a scientific paper after peer review. Use it to identify the real reviewer concern, decide the minimum sufficient revision, preserve evidential provenance, strengthen interpretation, write response letters, and run final consistency checks without overengineering the revision.
+description: Revise a scientific manuscript after peer review, prepare reviewer responses or audit a near-final submission for evidence, provenance and consistency. Exclude general drafting, translation and routine repository maintenance.
 ---
 
 # Scientific Paper Revision Skill
@@ -13,7 +13,7 @@ The goal is:
 
 Do **not** preload other repository files unless a task specifically needs a template or expanded checklist. This file is the default workflow.
 
-Open a supporting file when the task requires it.
+For one comment, trace the concern to its evidence and the proposed manuscript and response edits. Reserve the full passes in sections 9–10 for a near-final audit. If a required artifact is missing, identify the check it blocks and continue with the available evidence. Do not declare closure for an unchecked item.
 
 - Build or audit a response letter with the [reviewer response workflow](workflows/reviewer-response.md) and [response matrix](templates/reviewer-response-matrix.md).
 - Run a detailed revision review with the [revision audit](workflows/revision-audit.md). Use the [provenance checklist](checklists/provenance.md) when the history of a result is unclear.
